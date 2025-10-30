@@ -1,0 +1,201 @@
+/* Global styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: #B71C1C; /* Tumši sarkans fons */
+    color: #fff; /* Balts teksts uz sarkana fona */
+    font-size: 16px;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #fff;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    font-size: 2rem;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.2rem;
+    color: #f1f1f1; /* Gaiši pelēks teksts */
+}
+
+/* Main container */
+.container {
+    width: 100%;
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #880E4F; /* Tumši sarkans fons formulām un diviem elementiem */
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+.form-container {
+    margin-bottom: 20px;
+}
+
+/* Button styles */
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.button {
+    padding: 15px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #fff;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.register-button {
+    background-color: #FF5722; /* Tumši oranžs */
+}
+
+.login-button {
+    background-color: #4CAF50; /* Zaļš */
+}
+
+.button:hover {
+    opacity: 0.8;
+}
+
+.submit-button {
+    padding: 10px 20px;
+    background-color: #C2185B; /* Tumši rozā krāsa */
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+    background-color: #D81B60; /* Tumši rozā hover efekts */
+}
+
+/* Form styles */
+form {
+    display: grid;
+    gap: 20px;
+    text-align: left;
+}
+
+label {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff; /* Balts teksts */
+}
+
+input[type="text"], input[type="password"], select {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    background-color: #880E4F; /* Tumši sarkans fons ievadlaukiem */
+    color: #fff;
+}
+
+input[type="text"]:focus, input[type="password"]:focus, select:focus {
+    border-color: #FF5722; /* Oranžs fokuss */
+    outline: none;
+}
+
+/* Additional Styling */
+a {
+    color: #FF9800; /* Oranža krāsa */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Custom background */
+body {
+    background: linear-gradient(135deg, #B71C1C 0%, #C2185B 100%); /* Tumši sarkans un rozā gradienta fons */
+    background-attachment: fixed;
+    color: #fff;
+}
+
+/* Add shadow to buttons */
+.button {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.button:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Form inputs focus effect */
+input[type="text"], input[type="password"], select {
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus, input[type="password"]:focus, select:focus {
+    border-color: #FF9800; /* Oranžs fokusa efekts */
+}
+/* Progress bar stils */
+progress {
+    width: 100%;
+    height: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    background-color: #f3f3f3;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+progress::-webkit-progress-bar {
+    background-color: #f3f3f3;
+    border-radius: 8px;
+}
+
+progress::-webkit-progress-value {
+    background-color: #C2185B; /* Krāsaina josla */
+    border-radius: 8px;
+}
+
+progress::-moz-progress-bar {
+    background-color: #C2185B; /* Mozilla atbalstam */
+    border-radius: 8px;
+}
+
+/* Jaudas poga */
+button.submit-button {
+    padding: 10px 20px;
+    background-color: #C2185B;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button.submit-button:hover {
+    background-color: #D81B60;
+}
